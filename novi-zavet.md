@@ -1,1 +1,2 @@
+[[stari zavet]]
 [[novi]] [[zavet]]
