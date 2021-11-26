@@ -1,9 +1,11 @@
-U+0900 (2304)		ऀ	Mn
-(Nonspacing Mark)	Deva
-(Devanagari)	DEVANAGARI SIGN INVERTED CANDRABINDU
-U+0901 (2305)	Chandrabindu.svg	ँ	Mn
-(Nonspacing Mark)	Deva
-(Devanagari)	DEVANAGARI SIGN CANDRABINDU
+||||име|
+|--- |--- |--- |--- |
+|U+0900 (2304)|		ऀ	|Mn
+(Nonspacing Mark)	|Deva
+(Devanagari)	|DEVANAGARI SIGN INVERTED CANDRABINDU|
+|U+0901 (2305)|	Chandrabindu.svg	ँ	|Mn
+(Nonspacing Mark)	|Deva
+(Devanagari)	DEVANAGARI SIGN CANDRABINDU|
 U+0902 (2306)		ं	Mn
 (Nonspacing Mark)	Deva
 (Devanagari)	DEVANAGARI SIGN ANUSVARA
@@ -13,19 +15,19 @@ U+0903 (2307)		ः	Mc
 U+0904 (2308)		ऄ	Lo
 (Other Letter)	Deva
 (Devanagari)	DEVANAGARI LETTER SHORT A
-U+0905 (2309)	Devanagari a.svg	अ	Lo
+U+0905 (2309)	Devanagari a.svg	[[अ]]	Lo
 (Other Letter)	Deva
 (Devanagari)	DEVANAGARI LETTER A
-U+0906 (2310)	Devanagari aa.svg	आ	Lo
+U+0906 (2310)	Devanagari aa.svg	[[आ]]	Lo
 (Other Letter)	Deva
 (Devanagari)	DEVANAGARI LETTER AA
-U+0907 (2311)	Devanagari i.svg	इ	Lo
+U+0907 (2311)	Devanagari i.svg	[[इ]]	Lo
 (Other Letter)	Deva
 (Devanagari)	DEVANAGARI LETTER I
-U+0908 (2312)	Devanagari ii.svg	ई	Lo
+U+0908 (2312)	Devanagari ii.svg	[[ई]]	Lo
 (Other Letter)	Deva
 (Devanagari)	DEVANAGARI LETTER II
-U+0909 (2313)	Devanagari u.svg	उ	Lo
+U+0909 (2313)	Devanagari u.svg	[[उ]]	Lo
 (Other Letter)	Deva
 (Devanagari)	DEVANAGARI LETTER U
 U+090A (2314)	Devanagari uu.svg	ऊ	Lo
