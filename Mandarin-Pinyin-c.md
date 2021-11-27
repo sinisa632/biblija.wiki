@@ -1,15 +1,21 @@
-Cangjie · Four Corner · Pinyin · Jyutping · Zhuyin · Radical · Total Strokes
+Cangjie · Four Corner · [[Pinyin]] · Jyutping · Zhuyin · Radical · Total Strokes
 
-A - B - C - D - E - F - G - H - J - K - L - M - N - O - P - Q - R - S - T - W - X - Y - Z
+[[A]] - [[B]] - C - D - E - F - G - H - J - K - L - M - N - O - P - Q - R - S - T - W - X - Y - Z
 
 
-ca
-cā :	傪, 嚓, 拆, 擦, 攃, 𤄖, 䃰, 䌨, 蔡, 𨆾, 𨺭, 𪊗
-cǎ :	礤, 礸
-cà :	囃, 磣, 𥗭, 𥩝, 䟃, 遪, 䵽
-cai
-cāi :	偲, 啋, 婇, 㥒, 揌, 猜, 䞗, 䟀, 䠕
-cái :	㒲, 𢎂, 才, 扐, 材, 纔, 𦬁, 裁, 財, 财, 𧵤, 𨙴, 䴭
+[[ca]]
+
+[[cā]] :	傪, 嚓, 拆, 擦, 攃, 𤄖, 䃰, 䌨, 蔡, 𨆾, 𨺭, 𪊗
+
+[[cǎ]] :	礤, 礸
+
+[[cà]] :	囃, 磣, 𥗭, 𥩝, 䟃, 遪, 䵽
+
+[[cai]]
+
+[[cāi]] :	偲, 啋, 婇, 㥒, 揌, 猜, 䞗, 䟀, 䠕
+
+[[cái]] :	㒲, 𢎂, 才, 扐, 材, 纔, 𦬁, 裁, 財, 财, 𧵤, 𨙴, 䴭
 cǎi :	倸, 啋, 埰, 婇, 寀, 彩, 㥒, 採, 毝, 𤚀, 𤝭, 𤟖, 𤷕, 睬, 綵, 䌽, 䐆, 𧀊, 跴, 踩, 䣋, 采
 cài :	埰, 𡣮, 寀, 棌, 𤁱, 縩, 䌨, 菜, 蔡, 采, 𨯓, 𩁞, 𩧇, 䰂, 𪇭
 can
