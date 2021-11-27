@@ -1,5 +1,6 @@
-GenesisCHUÀNGSHÌJÌ创世纪
-
+Genesis
+CHUÀNGSHÌJÌ创世纪
+[[CHUÀNGSHÌJÌ创世纪 3]]
 CHAPTER 1
 "originally/at first/at the outset"[[Qǐchū]][[起初]] "God/unusual/mysterious/soul/spirit/divine essence/lively/spiritual being"shén神 to create/to bring about/to produce"chuàngzào创造 (n) heaven and earth; worldtiāndì天地。
 2 subor. part. adverbial)/-ly"De地 is/are/am/yes/to be"shì是 (adj) hollow, no meaning/(n) emptiness"kōngxū空虚 primal chaos/formless mass before creation in Chinese mythology"hùndùn混沌 。abyssYuān渊 fade/side/surface/aspect/top/face/flour/noodlesmiàn面 dark/darkly/darknesshēi’àn黑暗 。God/unusual/mysterious/soul/spirit/divine essence/lively/spiritual being"Shén神 (possessive, modifying, or descriptive particle)/of"de的 alert/departed soul/efficacious/quick/effective/intelligence"líng灵 be in motion/to move/to run"yùnxíng运行 (located) at/in/exist/(before verbs) immediately involved in/right in the middle of doing"zài在 water surface"shuǐmiàn水面 on/up/on top/upon/first (of two parts)/previous or last (week, etc.)/upper/higher/above/previous/to climb/to go into/above/to go up"shàng上 。
