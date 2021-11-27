@@ -12,8 +12,8 @@
 
 | | |[[U+5000 (倀) to U+57FF (埿)]] |
 |--- |--- |--- | 
-|[[U+4E00]] (19968)	It-一.png	|[[一]]	|[[CJK UNIFIED IDEOGRAPH-4E00]]|  
-|[[U+4E01]] (19969)	It-丁.png	|[[丁]]	|[[CJK UNIFIED IDEOGRAPH-4E01]]|  
+|[[U+4E00]] ([[19968]])	It-一.png	|[[一]]	|[[CJK UNIFIED IDEOGRAPH-4E00]]|  
+|[[U+4E01]] ([[19969]])	It-丁.png	|[[丁]]	|[[CJK UNIFIED IDEOGRAPH-4E01]]|  
 |[[U+4E02]] (19970)		|[[丂]]	|[[CJK UNIFIED IDEOGRAPH-4E02]]|  
 |[[U+4E03]] (19971)		|[[七]]	|[[CJK UNIFIED IDEOGRAPH-4E03]]|  
 |[[U+4E04]] (19972)	|	[[丄]]	|CJK UNIFIED IDEOGRAPH-4E04|
