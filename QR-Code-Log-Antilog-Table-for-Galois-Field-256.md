@@ -4,7 +4,7 @@ The following table contains the log and antilog values that are used in GF(256)
 |---|---|---|---|
 |[[0]]|	[[1]]			||
 |[[1]]|	[[2]]|		[[1]]	|[[0]]|
-2	4		2	1
+|[[2]]|[[4]]	|	[[2]]	|[[1]]|
 3	8		3	25
 4	16		4	2
 5	32		5	50
