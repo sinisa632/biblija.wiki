@@ -1,5 +1,5 @@
 The following table contains the log and antilog values that are used in GF(256) arithmetic, which is used for generating the error correction codes required for QR codes.
-
+[link](https://www.thonky.com/qr-code-tutorial/log-antilog-table)
 |Exponent of α|	Integer|	     	Integer	|Exponent of α|
 |---|---|---|---|
 |[[0]]|	[[1]]			||
