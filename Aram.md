@@ -20,9 +20,11 @@ Strana 1 od 4
 (Knjige Novoga zaveta/Jevrejima poslanica)
 ... dan govorio potom. 4:9  Dakle je ostavljeno još počivanje narodu Božijem. 4:10  Jer koji uđe u pokoj Njegov, i on počiva od dela svojih, kao i Bog od svojih. 4:11  Da se postaramo, dakle, ući u taj pokoj, ...
 
-5. Gal. Glava 05
-(Knjige Novoga zaveta/Galatima poslanica)
-Stojte dakle u slobodi kojom nas Hristos oslobodi, i ne dajte se opet u jaram ropstva uhvatiti. 5:2  Evo ja Pavle kažem vam da ako se obrežete Hristos vam ništa neće pomoći. 5:3  A opet svedočim svakom ...
+<img src="https://github.com/sinisa632/biblija/blob/bin/ara.png> width=250 align=rignt"
+
+5. [[Gal. Glava 05]]
+[[(Knjige Novoga zaveta/Galatima poslanica)]]
+[[Stojte]] [[dakle]] u slobodi kojom nas [[Hristos]] oslobodi, i ne dajte se opet u [[jaram]] ropstva uhvatiti. 5:2  Evo ja [[Pavle]] kažem vam da ako se [[obrežete]] Hristos vam ništa neće pomoći. 5:3  A opet [[svedočim]] svakom ...
 
 6. Gal. Glava 01
 (Knjige Novoga zaveta/Galatima poslanica)
