@@ -20,7 +20,7 @@ Strana 1 od 4
 (Knjige Novoga zaveta/Jevrejima poslanica)
 ... dan govorio potom. 4:9  Dakle je ostavljeno još počivanje narodu Božijem. 4:10  Jer koji uđe u pokoj Njegov, i on počiva od dela svojih, kao i Bog od svojih. 4:11  Da se postaramo, dakle, ući u taj pokoj, ...
 
-<img src="https://github.com/sinisa632/biblija/blob/bin/ara.png> width=250 align=rignt"
+<img src="https://github.com/sinisa632/biblija/blob/bin/ara.png"  width=550 align=right>
 
 5. [[Gal. Glava 05]]
 [[(Knjige Novoga zaveta/Galatima poslanica)]]
@@ -74,16 +74,16 @@ A Agripa reče Pavlu: Dopušta ti se da govoriš sam za se. Onda Pavle pruživš
 (Knjige Staroga zaveta/Knjiga proroka Nauma)
 ... 1:13  Nego ću sada slomiti jaram njegov s tebe, i pokidaću tvoje okove. 1:14  Ali za tebe zapovedi Gospod da se ne seje više ime tvoje; iz doma bogova tvojih istrebiću likove rezane i livene; načiniću ...
 
-18. Osija Glava 11
+18. [[Osija Glava 11]]
 (Knjige Staroga zaveta/Knjiga proroka Osije)
 ... ali ne poznaše da sam ih ja lečio. 11:4  Vukoh ih uzicama čovečijim, užima ljubavnim; i bih im kao oni koji im skidaju jaram s čeljusti, i davah im hranu. 11:5  Neće se vratiti u zemlju misirsku, nego ...
 
-19. Danilo Glava 07
-(Knjige Staroga zaveta/Knjiga proroka Danila)
+19. [[Danilo Glava 07]]
+[[(Knjige Staroga zaveta/Knjiga proroka Danila)]]
 ... mnogo mesa. 7:6  Potom videh, i gle, druga, kao ris, imaše na leđima četiri krila kao ptica, i četiri glave imaše zver, i dade joj se vlast. 7:7  Potom videh u utvarama noćnim, i gle, četvrta zver, koje ...
 
-20. Danilo Glava 04
-(Knjige Staroga zaveta/Knjiga proroka Danila)
+20. [[Danilo Glava 04]]
+[[(Knjige Staroga zaveta/Knjiga proroka Danila)]]
 ... se u hladu njegovom, i na granama njegovim stanovahu ptice nebeske, i od njega se hranjaše svako telo. 4:13  Videh u utvarama glave svoje na postelji svojoj, i gle, Stražar i Svetac siđe s neba. 4:14  ...
 « Početak  Prethodna  1  
 
