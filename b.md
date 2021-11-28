@@ -1,8 +1,8 @@
 |word	|O.T.	|N.T.	|Apocr.	|Bible|
 |---|---|---|---|---|
-|baal	|50	|1	|1	|52|
-|baal's	|1	|0	|0	|1|
-baalah	5	0	0	5
+|[[baal]]	|50	|1	|1	|52|
+|[[baal's]]	|1	|0	|0	|1|
+|[[baalah]]	|5	|0	|0	|5|
 baalath	3	0	0	3
 baalathbeer	1	0	0	1
 baalberith	2	0	0	2
