@@ -8,39 +8,39 @@ Prikaži #
 20
 Strana 1 od 3
 
-1. Jud. Glava 01
-(Knjige Novoga zaveta/Poslanica apostola Jude)
+1. [[Jud. Glava 01]]
+[[(Knjige Novoga zaveta/Poslanica apostola Jude)]]
 ... morski, koji se pene svojim sramotama, zvezde lažne, kojima se čuva mrak večne tame. 1:14  Ali i za ovakve prorokova Enoh, sedmi od Adama, govoreći: Gle, ide Gospod s hiljadama svetih anđela svojih 1:15  ...
 
-2. 3 Jov. Glava 01
-(Knjige Novoga zaveta/Treća poslanica apostola Jovana)
+2. [[3 Jov. Glava 01]]
+[[(Knjige Novoga zaveta/Treća poslanica apostola Jovana)]]
 ... svedočiše svi, i sama istina; a i mi svedočimo; i znate da je svedočanstvo naše istinito. 1:13  Mnogo imadoh da pišem; ali neću mastilom i perom da ti pišem; 1:14  Nego se nadam da ću te skoro videti; ...
 
-3. 2 Jov. Glava 01
-(Knjige Novoga zaveta/Druga poslanica apostola Jovana)
+3. [[2 Jov. Glava 01]]
+[[(Knjige Novoga zaveta/Druga poslanica apostola Jovana)]]
 ... i ne pozdravljajte se s njim; 1:11  Jer ko se pozdravi s njim, prima deo u njegovim zlim delima. 1:12  Mnogo bih vam imao pisati, ali ne htedoh hartijom i mastilom; jer se nadam da ću doći k vama i iz ...
 
-4. Jevr. Glava 13
-(Knjige Novoga zaveta/Jevrejima poslanica)
+4. [[Jevr. Glava 13]]
+[[(Knjige Novoga zaveta/Jevrejima poslanica)]]
 ... će dati odgovor, da to s radošću čine, a ne uzdišući; jer vam ovo ne pomaže. 13:18  Molite se Bogu za nas. Jer se nadamo da imamo dobru savest, starajući se u svemu dobro da živimo. 13:19  A odviše molim ...
 
-5. Jevr. Glava 12
-(Knjige Novoga zaveta/Jevrejima poslanica)
+5. [[Jevr. Glava 12]]
+[[(Knjige Novoga zaveta/Jevrejima poslanica)]]
 ... drhćem. 12:22  Nego, pristupiste k sionskoj gori, i ka gradu Boga Živoga, Jerusalimu nebeskom, i mnogim hiljadama anđela, 12:23  K saboru i crkvi prvorodnih koji su napisani na nebesima, i Bogu, sudiji ...
 
-6. Jevr. Glava 11
-(Knjige Novoga zaveta/Jevrejima poslanica)
+6. [[Jevr. Glava 11]]
+[[(Knjige Novoga zaveta/Jevrejima poslanica)]]
 Vera je, pak, tvrdo čekanje onog čemu se nadamo, i dokazivanje onog što ne vidimo. 11:2  Jer u njoj stari dobiše svedočanstvo. 11:3  Verom poznajemo da je svet rečju Božjom svršen, da je sve što vidimo ...
 
-7. Jevr. Glava 06
+7. [[Jevr. Glava 06]]
 (Knjige Novoga zaveta/Jevrejima poslanica)
 ... je rade, prima blagoslov od Boga; 6:8  A koja iznosi trnje i čičak, nepotrebna je i kletve blizu, koja se najposle sažeže. 6:9  Ali od vas, ljubazni, nadamo se boljem i šta se drži spasenja, ako i govorimo ...
 
-8. Filim. Glava 01
+8. [[Filim. Glava 01]]
 (Knjige Novoga zaveta/Filimonu poslanica)
 ... nadam da ću za vaše molitve biti darovan vama. 1:23  Pozdravlja te Epafras koji je sa mnom sužanj u Hristu Isusu, Marko, Aristarh, Dimas, Luka, pomagači moji. 1:24  Blagodat Gospoda našeg Isusa Hrista ...
 
-9. 2 Tim. Glava 01
+9. [[2 Tim. Glava 01]]
 (Knjige Novoga zaveta/Timoteju poslanica druga)
 ... i ovo stradam; ali se ne stidim, jer znam kome verovah, i uveren sam da je kadar amanet moj sačuvati za dan onaj. 1:13  Imaj u pameti obraz zdravih reči koje si čuo od mene, u veri i ljubavi Hrista Isusa. ...
 
@@ -242,18 +242,18 @@ A kad beše Amarfal car senarski, Arion car elasarski, Hodologomor car elamski i
 (Knjige Staroga zaveta/Prva knjiga Mojsijeva (Postanje))
 ... se rasejaše plemena hananejska. 10:19  I behu međe hananejske od Sidona idući na Gerar pa do Gaze, i idući na Sodom i Gomor i Adamu i Sevojim pa do Dasa. 10:20  To su sinovi Hamovi po porodicama svojim ...
 
-57. 1 Moj. Glava 05
-(Knjige Staroga zaveta/Prva knjiga Mojsijeva (Postanje))
+57. [[1 Moj. Glava 05]]
+[[(Knjige Staroga zaveta/Prva knjiga Mojsijeva (Postanje))]]
 Ovo je pleme Adamovo. Kad Bog stvori čoveka po obličju svom stvori ga. 5:2  Muško i žensko stvori ih, i blagoslovi ih, i nazva ih čovek, kad biše stvoreni. 5:3  I požive Adam sto trideset godina, i rodi ...
 
-58. 1 Moj. Glava 04
-(Knjige Staroga zaveta/Prva knjiga Mojsijeva (Postanje))
+58. [[1 Moj. Glava 04]]
+[[(Knjige Staroga zaveta/Prva knjiga Mojsijeva (Postanje))]]
 Iza toga Adam pozna Jevu ženu svoju, a ona zatrudni i rodi Kajina, i reče: Dobih čoveka od Gospoda. 4:2  I rodi opet brata njegovog Avelja. I Avelj posta pastir a Kajin ratar. 4:3  A posle nekog vremena ...
 
-59. 1 Moj. Glava 03
-(Knjige Staroga zaveta/Prva knjiga Mojsijeva (Postanje))
+59. [[1 Moj. Glava 03]]
+[[(Knjige Staroga zaveta/Prva knjiga Mojsijeva (Postanje))]]
 ... po vrtu kad zahladi; i sakri se Adam i žena mu ispred Gospoda Boga među drveta u vrtu. 3:9  A Gospod Bog viknu Adama i reče mu: Gde si? 3:10  A on reče: Čuh glas Tvoj u vrtu, pa se poplaših, jer sam go, ...
 
-60. 1 Moj. Glava 02
-(Knjige Staroga zaveta/Prva knjiga Mojsijeva (Postanje))
+60. [[1 Moj. Glava 02]]
+[[(Knjige Staroga zaveta/Prva knjiga Mojsijeva (Postanje))]]
 ... čovek sam; da mu načinim druga prema njemu. 2:19  Jer Gospod Bog stvori od zemlje sve zveri poljske i sve ptice nebeske, i dovede k Adamu da vidi kako će koju nazvati, pa kako Adam nazove koju životinju ...
