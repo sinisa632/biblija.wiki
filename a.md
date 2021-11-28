@@ -5,12 +5,13 @@
 
 [[Aram]]
 
-word	O.T.	N.T.	Apocr.	Bible
-a	4697	1519	1366	7582
-aalar	0	0	1	1
-aaron	299	4	15	318
-aaron's	30	1	0	31
-aaronites	2	0	0	2
+|word	|O.T.	|N.T.	|Apocr.	|Bible|
+|---|---|---|---|---|
+|a|	4697	|1519	|1366	|7582|
+|aalar	|0	|0	|1	|1|
+aaron	|299|	4|	15	|318|
+aaron's	|30|	1|	0	|31|
+aaronites|	2|	0|	0|	2|
 abacuc	0	0	1	1
 abaddon	0	1	0	1
 abadias	0	0	1	1
