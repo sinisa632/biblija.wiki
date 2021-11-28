@@ -12,7 +12,7 @@ Strana 1 od 4
 (Knjige Novoga zaveta/Prva poslanica apostola Jovana)
 ... li u videlu hodimo, kao što je On sam u videlu, imamo zajednicu jedan s drugim, i krv Isusa Hrista, Sina Njegovog, očišćava nas od svakog greha. 1:8  Ako kažemo da greha nemamo, sebe varamo, i istine nema ...
 
-3. 2 Pet. Glava 02
+3. [[2 Pet. Glava 02]]
 (Knjige Novoga zaveta/Druga poslanica apostola Petra)
 ... da je slast častiti se svaki dan; oni su sramota i greh, koji se hrane svojim prevarama, jedući s vama; 2:14  Imajući oči pune preljubočinstva i neprestanog greha; prelašćujući neutvrđene duše; imaju srce ...
 
@@ -40,11 +40,11 @@ Stojte dakle u slobodi kojom nas Hristos oslobodi, i ne dajte se opet u jaram ro
 (Knjige Novoga zaveta/Korinćanima poslanica prva)
 ... trebaš mi; ili opet glava nogama: Ne trebate mi. 12:22  Nego još koji se udi tela čine da su najslabiji najpotrebniji su. 12:23  I koji nam se čine da su najsramotniji na telu, na one udaramo najveću čast; ...
 
-10. Rim. Glava 14
+10. [[Rim. Glava 14]]
 (Knjige Novoga zaveta/Rimljanima poslanica)
 ... 14:17  Jer carstvo Božije nije jelo i piće, nego pravda i mir i radost u Duhu Svetome. 14:18  Jer koji ovim služi Hristu ugodan je Bogu i mio ljudima. 14:19  Tako, dakle, da se staramo za mir i za ono ...
 
-11. Dela Glava 26
+11. [[Dela Glava 26]]
 (Knjige Novoga zaveta/Dela Svetih Apostola)
 A Agripa reče Pavlu: Dopušta ti se da govoriš sam za se. Onda Pavle pruživši ruku odgovaraše: 26:2  Za sreću svoju držim, care Agripa, što se danas pred tobom odgovaram za sve što me potvoraju Jevreji, ...
 
@@ -56,17 +56,17 @@ A Agripa reče Pavlu: Dopušta ti se da govoriš sam za se. Onda Pavle pruživš
 (Knjige Novoga zaveta/Dela Svetih Apostola)
 ... nikakve razlike među nama i njima, očistivši verom srca njihova. 15:10  Sad dakle šta kušate Boga i hoćete da metnete učenicima jaram na vrat, kog ni očevi naši ni mi mogosmo poneti? 15:11  Nego verujemo ...
 
-14. Luka Glava 03
+14. [[Luka Glava 03]]
 (Knjige Novoga zaveta/Sveto Jevanđelje po Luki)
-... sina Voozovog, sina Salmonovog, sina Naasonovog, 3:33  Sina Aminadavovog, sina Aramovog, sina Esromovog, sina Faresovog, sina Judinog, 3:34  Sina Jakovljevog, sina Isakovog, sina Avraamovog, sina Tarinog, ...
+... sina [[Voozovog]], sina [[Salmonovog]], sina [[Naasonovog]], 3:33  Sina [[Aminadavovog]], sina [[Aramovog]], sina [[Esromovog]], sina [[Faresovog]], sina [[Judinog]], 3:34  Sina [[Jakovljevog]], sina [[Isakovog]], sina [[Avraamovog]], sina [[Tarinog]], ...
 
-15. Mat. Glava 11
+15. [[Mat. Glava 11]]
 (Knjige Novoga zaveta/Sveto Jevanđelje po Mateju)
 ... hoće kazati. 11:28  Hodite k meni svi koji ste umorni i natovareni, i ja ću vas odmoriti. 11:29  Uzmite jaram moj na sebe, i naučite se od mene; jer sam ja krotak i smeran u srcu, i naći ćete pokoj dušama ...
 
 16. Mat. Glava 01
 (Knjige Novoga zaveta/Sveto Jevanđelje po Mateju)
-... Arama. 1:4  A Aram rodi Aminadava. A Aminadav rodi Naasona. A Naason rodi Salmona. 1:5  A Salmon rodi Vooza s Rahavom. A Vooz rodi Ovida s Rutom. A Ovid rodi Jeseja. 1:6  A Jesej rodi Davida cara. A David ...
+... Arama. 1:4  A [[Aram]] rodi [[Aminadava]]. A [[Aminadav]] rodi [[Naasona]]. A [[Naason]] rodi [[Salmona]]. 1:5  A [[Salmon]] rodi [[Vooza]] s [[Rahavom]]. A [[Vooz]] rodi [[Ovida]] s [[Rutom]]. A [[Ovid]] rodi [[Jeseja]]. 1:6  A [[Jesej]] rodi [[Davida]] cara. A [[David]] ...
 
 17. Naum Glava 01
 (Knjige Staroga zaveta/Knjiga proroka Nauma)
