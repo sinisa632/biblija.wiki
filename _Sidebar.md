@@ -10,3 +10,9 @@
 [wordproject](https://www.wordproject.org/bibles/in/01/1.htm)
 
 [tinker](https://www.tinkercad.com/users/5PwvpCgYMRW-sinisha-stamatovi-632)
+
+[taj](https://sinisa632taj.blogspot.com/)
+
+[kina](https://sinisa632kina.blogspot.com/2019/07/119.html)
+
+[radikali](https://sinisa632kinar.blogspot.com/)
