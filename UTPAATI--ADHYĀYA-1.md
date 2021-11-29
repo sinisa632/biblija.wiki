@@ -1,6 +1,8 @@
 # ADHYĀYA 1
 [[aadi]] [[men]] parameshvar ne akash aur prathvee kee srashtti kee.
+
 2 aur prathvee bedaul aur sunasan padee thee aur gahare jal ke upar aandhiayara tha: tatha parameshvar ka atma jal ke upar mandlata tha.
+
 3 tab parameshvar ne kaha, ujiyala ho: to ujiyala ho gaya.
 4 aur parameshvar ne ujiyale ko dekha ki achchha haai aur parameshvar ne ujiyale ko andhiayare se alag kiya.
 5 aur parameshvar ne ujiyale ko din aur andhiayare ko rat kaha. tatha sanjh hui fir bhor hua. is prakar pahila din ho gaya..
