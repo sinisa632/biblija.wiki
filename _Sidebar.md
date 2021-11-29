@@ -4,6 +4,7 @@
 
 [trag](https://www.svetopismo.info/)
 [pismo](https://www.pravoslavna-srbija.com/sveto-pismo-biblija/)
+[ART](https://www.artbible.info/)
 
 [cutt.ly](https://cutt.ly/)
 
