@@ -1,13 +1,14 @@
 ##  [[Bo]] [[og]]
 # [[Бог]]
 
+>[[神]]
 
-1. Otk. Glava 22
-(Knjige Novoga zaveta/Otkrivenje Jovanovo)
-... Njegovo, i ime Njegovo biće na čelima njihovim. 22:5  I noći tamo neće biti, i neće potrebovati videla od žiška, ni videla sunčanog, jer će ih obasjavati Gospod Bog, i carovaće va vek veka. 22:6  I reče ...
+1. [[Otk. Glava 22]]
+[[(Knjige Novoga zaveta/Otkrivenje Jovanovo)]]
+... Njegovo, i ime Njegovo biće na čelima njihovim. [[22:5]]  I noći tamo neće biti, i neće potrebovati videla od žiška, ni videla sunčanog, jer će ih obasjavati Gospod Bog, i carovaće va vek veka. [[22:6]]  I [[reče]] ...
 
-2. Otk. Glava 21
-(Knjige Novoga zaveta/Otkrivenje Jovanovo)
+2. [[Otk. Glava 21]]
+[[(Knjige Novoga zaveta/Otkrivenje Jovanovo)]]
 I videh nebo novo i zemlju novu; jer prvo nebo i prva zemlja prođoše, i mora više nema. 21:2  I ja Jovan videh grad sveti, Jerusalim nov, gde silazi od Boga s neba, pripravljen kao nevesta ukrašena mužu ...
 
 3. Otk. Glava 20
