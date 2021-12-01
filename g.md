@@ -1,6 +1,8 @@
-word	O.T.	N.T.	Apocr.	Bible
-gaal	9	0	0	9
-gaash	4	0	0	4
+
+|word	|O.T.	|N.T.	|Apocr.	|Bible|
+|---|---:|---:|---:|---:|
+|[[gaal]]	|9	|0	|0	|9|
+|[[gaash]]	|4	|0	|0	|4|
 gaba	3	0	0	3
 gabael	0	0	8	8
 gabatha	0	0	1	1
