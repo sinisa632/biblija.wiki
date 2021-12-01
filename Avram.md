@@ -9,15 +9,15 @@ Ukupno61 pronađenih rezultata.
 
 Prikaži # 
 20
-Strana 1 od 4
+Strana [[1]] [[od]] [[4]]
 
-1. 1 Pet. Glava 03
-(Knjige Novoga zaveta/Prva poslanica apostola Petra)
-... koje se uzdahu u Boga i pokoravahu se svojim muževima. 3:6  Kao što Sara slušaše Avrama, i zvaše ga gospodarem; koje ste vi kćeri postale, ako činite dobro, i ne bojite se nikakvog straha. 3:7  Tako i ...
+1. [[1 Pet. Glava 03]]
+[[(Knjige Novoga zaveta/Prva poslanica apostola Petra)]]
+... [[koje se uzdahu u Boga i pokoravahu se svojim muževima]]. [[3:6]]  [[Kao što Sara slušaše Avrama, i zvaše ga gospodarem; koje ste vi kćeri postale, ako činite dobro, i ne bojite se nikakvog straha]]. [[3:7]]  [[Tako i]] ...
 
-2. Jevr. Glava 07
-(Knjige Novoga zaveta/Jevrejima poslanica)
-... svoje, ako su i izišli iz bedara Avramovih. 7:6  Ali onaj koji se ne broji od njihovog roda, uze desetak od Avraama, i blagoslovi onog koji ima obećanje. 7:7  Ali bez svakog izgovora manje blagoslovi veće. ...
+2. [[Jevr. Glava 07]]
+[[(Knjige Novoga zaveta/Jevrejima poslanica)]]
+... svoje, ako su i izišli iz bedara Avramovih. [[7:6]]  [[Ali onaj koji se ne broji od njihovog roda, uze desetak od Avraama, i blagoslovi onog koji ima obećanje]]. [[7:7]]  [[Ali bez svakog izgovora manje blagoslovi veće]]. ...
 
 3. Jevr. Glava 06
 (Knjige Novoga zaveta/Jevrejima poslanica)
