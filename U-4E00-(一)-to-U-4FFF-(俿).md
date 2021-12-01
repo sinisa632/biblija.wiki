@@ -29,14 +29,14 @@
 |U+4E0E (19982)	|<img src="https://github.com/sinisa632/biblija/blob/bin/00115.jpg" width=50 align=center>	|[[与]]	|CJK UNIFIED IDEOGRAPH-4E0E|
 |U+4E0F ([[19983]])	|<img src="https://github.com/sinisa632/biblija/blob/bin/00116.jpg" width=50 align=center>	|[[丏]]	|CJK UNIFIED IDEOGRAPH-4E0F|
 |U+4E10 ([[19984]])	|<img src="https://github.com/sinisa632/biblija/blob/bin/00117.jpg" width=50 align=center>	|[[丐]]	|CJK UNIFIED IDEOGRAPH-4E10|
-|U+4E11 ([[19985]])	|	|[[丑]]	|CJK UNIFIED IDEOGRAPH-4E11|
-|U+4E12 ([[19986]])	|	|[[丒]]	|CJK UNIFIED IDEOGRAPH-4E12|
-|U+4E13 ([[19987]])	|	|[[专]]	|CJK UNIFIED IDEOGRAPH-4E13|
-|U+4E14 ([[19988]])	|	|[[且]]	|CJK UNIFIED IDEOGRAPH-4E14|
-|U+4E15 ([[19989]])	|	|[[丕]]	|CJK UNIFIED IDEOGRAPH-4E15|
-|U+4E16 ([[19990]])	|It-世.png	|[[世]]	|CJK UNIFIED IDEOGRAPH-4E16|
-|U+4E17 ([[19991]])	|	|[[丗]]	|CJK UNIFIED IDEOGRAPH-4E17|
-|U+4E18 ([[19992]])	|	|[[丘]]	|CJK UNIFIED IDEOGRAPH-4E18|
+|U+4E11 ([[19985]])	|<img src="https://github.com/sinisa632/biblija/blob/bin/00118.jpg" width=50 align=center>	|[[丑]]	|CJK UNIFIED IDEOGRAPH-4E11|
+|U+4E12 ([[19986]])	|<img src="https://github.com/sinisa632/biblija/blob/bin/00119.jpg" width=50 align=center>	|[[丒]]	|CJK UNIFIED IDEOGRAPH-4E12|
+|U+4E13 ([[19987]])	|<img src="https://github.com/sinisa632/biblija/blob/bin/00120.jpg" width=50 align=center>	|[[专]]	|CJK UNIFIED IDEOGRAPH-4E13|
+|U+4E14 ([[19988]])	|<img src="https://github.com/sinisa632/biblija/blob/bin/00121.jpg" width=50 align=center>	|[[且]]	|CJK UNIFIED IDEOGRAPH-4E14|
+|U+4E15 ([[19989]])	|<img src="https://github.com/sinisa632/biblija/blob/bin/00122.jpg" width=50 align=center>	|[[丕]]	|CJK UNIFIED IDEOGRAPH-4E15|
+|U+4E16 ([[19990]])	|<img src="https://github.com/sinisa632/biblija/blob/bin/00123.jpg" width=50 align=center> It-世.png	|[[世]]	|CJK UNIFIED IDEOGRAPH-4E16|
+|U+4E17 ([[19991]])	|<img src="https://github.com/sinisa632/biblija/blob/bin/00124.jpg" width=50 align=center>	|[[丗]]	|CJK UNIFIED IDEOGRAPH-4E17|
+|U+4E18 ([[19992]])	|<img src="https://github.com/sinisa632/biblija/blob/bin/00125.jpg" width=50 align=center>	|[[丘]]	|CJK UNIFIED IDEOGRAPH-4E18|
 |U+4E19 ([[19993]])	|	|[[丙]]	|CJK UNIFIED IDEOGRAPH-4E19|
 |U+4E1A ([[19994]])	|	|[[业]]	|CJK UNIFIED IDEOGRAPH-4E1A|
 |U+4E1B ([[19995]])	|	|[[丛]]	|CJK UNIFIED IDEOGRAPH-4E1B|
