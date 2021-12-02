@@ -11,7 +11,7 @@
 *  [[U+9800 (頀) do U+9FFC (鿼)]]
 
 |[blog](https://cutt.ly/NQpV9F)| | |[[U+5000 (倀) to U+57FF (埿)]] |
-|--- |--- |--- |---| 
+|---|---|---|---| 
 |[[U+4E00]] ([[19968]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00101.jpg" width=50 align=center>	It-一.png	|[[一]]	|[[CJK UNIFIED IDEOGRAPH-4E00]]|  
 |[[U+4E01]] ([[19969]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00102.jpg" width=50 align=center>	It-丁.png	|[[丁]]	|[[CJK UNIFIED IDEOGRAPH-4E01]]|  
 |[[U+4E02]] ([[19970]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00103.jpg" width=50 align=center>	|	[[丂]]	|[[CJK UNIFIED IDEOGRAPH-4E02]]|  
@@ -257,7 +257,7 @@
 |U+4EF2 (20210)|		|[[仲]]	|CJK UNIFIED IDEOGRAPH-4EF2|
 |U+4EF3 (20211)|		|[[仳]]	|CJK UNIFIED IDEOGRAPH-4EF3|
 |U+4EF4 (20212)|		|[[仴]]	|CJK UNIFIED IDEOGRAPH-4EF4|
-|U+4EF5 (20213)|		|[[仵]]	|CJK UNIFIED IDEOGRAPH-4EF5|
+|U+4EF5 ([[20213]])|		|[[仵]]	|CJK UNIFIED IDEOGRAPH-4EF5|
 |U+4EF6 ([[20214]])|		|[[件]]	|CJK UNIFIED IDEOGRAPH-4EF6|
 |U+4EF7 ([[20215]])|		|[[价]]	|CJK UNIFIED IDEOGRAPH-4EF7|
 |U+4EF8 ([[20216]])|		|[[仸]]	|CJK UNIFIED IDEOGRAPH-4EF8|
