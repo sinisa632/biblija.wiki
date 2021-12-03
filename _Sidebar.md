@@ -17,3 +17,5 @@
 [kina](https://sinisa632kina.blogspot.com/2019/07/119.html)
 
 [radikali](https://sinisa632kinar.blogspot.com/)
+
+[sha 256](https://md5decrypt.net/en/Sha256/#answer)
