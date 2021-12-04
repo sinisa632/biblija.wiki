@@ -2,5 +2,5 @@
 <p> [[1 Moj. Glava 04]]</p>
 </div>
 <div align=right>
-<p>   [[1 Moj. Glava 05]]</p>
+<p>   [[1 Moj. Glava 06]]</p>
 </div>
