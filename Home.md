@@ -1,4 +1,11 @@
 Welcome to the biblija wiki!
+
+[[000101001]]
+
+<div align=center>
+
+<p> proba </p>
+</div>
 <!DOCTYPE html>
 <html>
 <head>
