@@ -1,3 +1,5 @@
 [[Библија]] [[a]] [[b]] [[v]] [[g]]
 
 [[Садржај Светог Писма]]
+
+[rt](https://www.rapidtables.com/convert/number/ascii-hex-bin-dec-converter.html)
