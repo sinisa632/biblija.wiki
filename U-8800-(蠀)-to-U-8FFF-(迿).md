@@ -10,7 +10,8 @@
 *  [[U+9000 (退) to U+97FF (響)]]
 * [[U+9800 (頀) to U+9FFC (鿼)]]
 
-
+|1|2|3|
+|---|---|---|
 |U+8800 ([[34816]])|		[[蠀]]	|CJK UNIFIED IDEOGRAPH-8800|
 |U+8801 ([[34817]])|		[[蠁]]	|CJK UNIFIED IDEOGRAPH-8801|
 U+8802 (34818)		蠂	CJK UNIFIED IDEOGRAPH-8802
