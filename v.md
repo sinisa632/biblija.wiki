@@ -1,9 +1,9 @@
 
 |word	|O.T.	|N.T.	|Apocr.	|Bible|
 |---|---:|---:|---:|---:|
-|vagabond|	2	|1	|0	|3|
-|vagabonds	|1	|0	|0	|1|
-vail	31	4	0	35
+|[[vagabond]]|	2	|1	|0	|3|
+|[[vagabonds]]	|1	|0	|0	|1|
+|[[vail]]	|31	|4	|0	|35|
 vails	1	0	0	1
 vain	69	33	23	125
 vainglory	0	1	0	1
