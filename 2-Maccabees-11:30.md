@@ -1,0 +1,1 @@
+30 Wherefore they that will depart shall have safe conduct till the thirtieth day of [[Xanthicus]] with security.
