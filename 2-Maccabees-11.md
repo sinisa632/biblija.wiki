@@ -58,7 +58,7 @@
 
 29 Menelans declared unto us, that your desire was to return home, and to follow your own business:
 
-30 Wherefore they that will depart shall have safe conduct till the thirtieth day of [[Xanthicus]] with security.
+[[30|2 Maccabees 11:30]] Wherefore they that will depart shall have safe conduct till the thirtieth day of [[Xanthicus]] with security.
 
 31 And the Jews shall use their own kind of meats and laws, as before; and none of them any manner of ways shall be molested for things ignorantly done.
 
