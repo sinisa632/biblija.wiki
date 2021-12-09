@@ -3,8 +3,8 @@ This table shows in how many verses each word is being used.
 
 |word|	O.T.|	N.T.|	Apocr.|	Bible|
 |---|---|---|---|---|
-|[[ha]]	|1	|0	|0	|1|
-|[[haahashtari]]|	1|	0|	0|	1|
+|[[ha]]	|[1](https:/cutt.ly/ghclh)	|0	|0	|1|
+|[[haahashtari]]|	[1]|	0|	0|	1|
 habaiah	2	0	0	2
 habakkuk	2	0	0	2
 habaziniah	1	0	0	1
