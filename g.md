@@ -469,4 +469,4 @@ gurbaal	1	0	0	1
 gush	1	0	0	1
 gushed	4	1	1	6
 gutter	1	0	0	1
-gutters	2	0	0	2
+|[[gutters]]	|2	|0	|0	|2|
