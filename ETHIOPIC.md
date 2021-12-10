@@ -1,7 +1,9 @@
-U+1200 (4608)		ሀ	Lo
-(Other Letter)	ETHIOPIC SYLLABLE HA
-U+1201 (4609)		ሁ	Lo
-(Other Letter)	ETHIOPIC SYLLABLE HU
+|1|2|3|4|
+|---|---|---|---|
+|U+1200 ([[4608]])		|ሀ|	Lo
+|||(Other Letter)	|ETHIOPIC SYLLABLE HA|
+|U+1201 (4609)|		ሁ|	Lo|
+|||(Other Letter)	|ETHIOPIC SYLLABLE HU|
 U+1202 (4610)		ሂ	Lo
 (Other Letter)	ETHIOPIC SYLLABLE HI
 U+1203 (4611)		ሃ	Lo
