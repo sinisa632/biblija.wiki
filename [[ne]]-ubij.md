@@ -1,4 +1,7 @@
-1. Otk. Glava 09
+# [[ne]] [[ubij]]
+
+[[1. Otk. Glava 09]]
+
 (Knjige Novoga zaveta/Otkrivenje Jovanovo)
 ... drvetu, nego samo ljudima koji nemaju pečat Božji na čelima svojim. 9:5  I dade im se da ih [[ne]] [[ubijaju]], nego da ih muče pet meseci; i mučenje njihovo beše kao mučenje skorpijino kad ujede čoveka; 9:6  ...
 
@@ -14,7 +17,8 @@
 (Knjige Novoga zaveta/Dela Svetih Apostola)
 ... 23:12  A kad bi dan, učiniše neki od Jevreja veće i zakleše se govoreći da neće ni jesti ni piti dokle ne ubiju Pavla. 23:13  A beše ih više od četrdeset koji ovu kletvu učiniše. 23:14  Ovi pristupivši ...
 
-5. Luka Glava 18
+[[5. Luka Glava 18]]
+
 (Knjige Novoga zaveta/Sveto Jevanđelje po Luki)
 ... preljube; ne ubij; ne ukradi; ne svedoči lažno; poštuj oca i mater svoju. 18:21  A on reče: Sve sam ovo sačuvao od mladosti svoje. 18:22  A kad to ču Isus reče mu: Još ti jedno nedostaje: prodaj sve što ...
 
