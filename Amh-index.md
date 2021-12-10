@@ -1,66 +1,11 @@
 |uh*|	oo|	ee|	aa/a|	ae/ay|	eh|	O|
 |---|---|---|---|---|---|---|
-|[[H]] [[ሀ]]|[[Ha]] [[ሁ]]|[[Hu]] [[ሂ]]|[[Hee]] [[ሃ]]|[[Haa]] [[ሄ]]|[[Hae]] [[ህ]]|[[Heh]] [[ሆ]]|[[Ho]]|
-|[[L]] [[ለ]]|
-Le
-ሉ
-Lu
-ሊ
-Lee
-ላ
-La
-ሌ
-Lay
-ል
-Leh
-ሎ
-Lo
-H
-ሐ
-Ha
-ሑ
-Hu
-ሒ
-Hee
-ሓ
-Haa
-ሔ
-Hae
-ሕ
-Heh
-ሖ
-Ho
-M
-መ
-Muh
-ሙ
-Moo
-ሚ
-Mee
-ማ
-Ma
-ሜ
-Mae
-ም
-Mih
-ሞ
-Mo
-S
-ሠ
-Seh
-ሡ
-Soo
-ሢ
-See
-ሣ
-Sa
-ሤ
-Sae
-ሥ
-Sih
-ሦ
-So
-R
+|[[H]]| [[ሀ]] [[Ha]] |[[ሁ]] [[Hu]] |[[ሂ]] [[Hee]] |[[ሃ]] [[Haa]] |[[ሄ]] [[Hae]] |[[ህ]] [[Heh]] |[[ሆ]][[Ho]]|
+|[[L]]| [[ለ]] [[Le]] |[[ሉ]] [[Lu]] |[[ሊ]] [[Lee]] |[[ላ]] [[La]] |[[ሌ]] [[Lay]] |[[ል]] [[Leh]] |[[ሎ]] [[Lo]]|
+|H |ሐ Ha |ሑ |Hu ሒ |Hee ሓ |Haa ሔ |Hae |ሕ Heh |ሖ Ho |
+|M |መ Muh |ሙ Moo |ሚ Mee |ማ Ma |ሜ Mae |ም Mih |ሞ Mo|
+|S|ሠ Seh|ሡ Soo |ሢ See |ሣ Sa |ሤ Sae |ሥ Sih |ሦ So |
+|R
 ረ
 Reh
 ሩ
