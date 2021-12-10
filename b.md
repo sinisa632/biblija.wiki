@@ -96,7 +96,7 @@ balaam's	3	0	0	3
 balac	0	1	0	1
 baladan	2	0	0	2
 balah	1	0	0	1
-balak	40	0	0	40
+|[[balak]]|	40	|0	|0	|40|
 balak's	1	0	0	1
 balamo	0	0	1	1
 balance	8	0	7	15
