@@ -1,43 +1,43 @@
 |1|2|3|4|
 |---|---|---|---|
-|U+1200 ([[4608]])		|ሀ|	Lo
-|||(Other Letter)	|ETHIOPIC SYLLABLE HA|
-|U+1201 (4609)|		ሁ|	Lo|
-|||(Other Letter)	|ETHIOPIC SYLLABLE HU|
-U+1202 (4610)		ሂ	Lo
-(Other Letter)	ETHIOPIC SYLLABLE HI
-U+1203 (4611)		ሃ	Lo
-(Other Letter)	ETHIOPIC SYLLABLE HAA
-U+1204 (4612)		ሄ	Lo
-(Other Letter)	ETHIOPIC SYLLABLE HEE
-U+1205 (4613)		ህ	Lo
-(Other Letter)	ETHIOPIC SYLLABLE HE
-U+1206 (4614)		ሆ	Lo
-(Other Letter)	ETHIOPIC SYLLABLE HO
-U+1207 (4615)		ሇ	Lo
-(Other Letter)	ETHIOPIC SYLLABLE HOA
-U+1208 (4616)		ለ	Lo
-(Other Letter)	ETHIOPIC SYLLABLE LA
-U+1209 (4617)		ሉ	Lo
-(Other Letter)	ETHIOPIC SYLLABLE LU
-U+120A (4618)		ሊ	Lo
-(Other Letter)	ETHIOPIC SYLLABLE LI
-U+120B (4619)		ላ	Lo
-(Other Letter)	ETHIOPIC SYLLABLE LAA
-U+120C (4620)		ሌ	Lo
-(Other Letter)	ETHIOPIC SYLLABLE LEE
-U+120D (4621)		ል	Lo
-(Other Letter)	ETHIOPIC SYLLABLE LE
-U+120E (4622)		ሎ	Lo
+|U+1200 ([[4608]])		|[[ሀ]]|	Lo
+|||(Other Letter)	|ETHIOPIC SYLLABLE [[HA]]|
+|U+1201 ([[4609]])|		[[ሁ]]|	Lo|
+|||(Other Letter)	|ETHIOPIC SYLLABLE [[HU]]|
+U+1202 (4610)		[[ሂ]]	Lo
+(Other Letter)	ETHIOPIC SYLLABLE [[HI]]
+U+1203 (4611)		[[ሃ]]	Lo
+(Other Letter)	ETHIOPIC SYLLABLE [[HAA]]
+U+1204 (4612)		[[ሄ]]	Lo
+(Other Letter)	ETHIOPIC SYLLABLE [[HEE]]
+U+1205 (4613)		[[ህ]]	Lo
+(Other Letter)	ETHIOPIC SYLLABLE [[HE]]
+U+1206 (4614)		[[ሆ]]	Lo
+(Other Letter)	ETHIOPIC SYLLABLE [[HO]]
+U+1207 (4615)		[[ሇ]]	Lo
+(Other Letter)	ETHIOPIC SYLLABLE [[HOA]]
+U+1208 (4616)		[[ለ]]	Lo
+(Other Letter)	ETHIOPIC SYLLABLE [[LA]]
+U+1209 (4617)		[[ሉ]]	Lo
+(Other Letter)	ETHIOPIC SYLLABLE [[LU]]
+U+120A (4618)		[[ሊ]]	Lo
+(Other Letter)	ETHIOPIC SYLLABLE [[LI]]
+U+120B (4619)		[[ላ]]	Lo
+(Other Letter)	ETHIOPIC SYLLABLE [[LAA]]
+U+120C (4620)		[[ሌ]]	Lo
+(Other Letter)	ETHIOPIC SYLLABLE [[LEE]]
+U+120D (4621)		[[ል]]	[[Lo]]
+([[Other]] [[Letter]])	ETHIOPIC SYLLABLE [[LE]]
+U+120E ([[4622]])		[[ሎ]]	Lo
 (Other Letter)	ETHIOPIC SYLLABLE LO
-U+120F (4623)		ሏ	Lo
-(Other Letter)	ETHIOPIC SYLLABLE LWA
-U+1210 (4624)		ሐ	Lo
-(Other Letter)	ETHIOPIC SYLLABLE HHA
-U+1211 (4625)		ሑ	Lo
-(Other Letter)	ETHIOPIC SYLLABLE HHU
+U+120F ([[4623]])		[[ሏ]]	Lo
+(Other Letter)	ETHIOPIC SYLLABLE [[LWA]]
+U+1210 ([[4624]])		ሐ	Lo
+(Other Letter)	ETHIOPIC SYLLABLE [[HHA]]
+U+1211 ([[4625]])		ሑ	Lo
+(Other Letter)	ETHIOPIC SYLLABLE [[HHU]]
 U+1212 (4626)		ሒ	Lo
-(Other Letter)	ETHIOPIC SYLLABLE HHI
+(Other Letter)	ETHIOPIC SYLLABLE [[HHI]]
 U+1213 (4627)		ሓ	Lo
 (Other Letter)	ETHIOPIC SYLLABLE HHAA
 U+1214 (4628)		ሔ	Lo
