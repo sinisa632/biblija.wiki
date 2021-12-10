@@ -1,0 +1,1 @@
+![ogledalo](https://github.com/sinisa632/biblija/blob/glava/_jpg/_fun/image%20(9).png)
