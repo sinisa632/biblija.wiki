@@ -1,1 +1,1 @@
-novi [[srpski]] [[prevod]]
+[[n]][[ovi]] [[srpski]] [[prevod]]
