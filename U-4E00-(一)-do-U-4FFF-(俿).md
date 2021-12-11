@@ -12,13 +12,13 @@
 
 |[blog](https://cutt.ly/NQpV9F)| | [[4E28]] |[[U+5000 (倀) to U+57FF (埿)]] |
 |---|---|---|---| 
-|[[U+4E00]] ([[19968]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00101.jpg" width=50 align=center>	It-一.png	|[[一]]	|[[CJK UNIFIED IDEOGRAPH-4E00]]|  
-|[[U+4E01]] ([[19969]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00102.jpg" width=50 align=center>		|[[丁]]	|[[CJK UNIFIED IDEOGRAPH-4E01]]|  
-|[[U+4E02]] ([[19970]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00103.jpg" width=50 align=center>	|	[[丂]]	|[[CJK UNIFIED IDEOGRAPH-4E02]]|  
-|[[U+4E03]] ([[19971]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00104.jpg" width=50 align=center>	|	[[七]]	|[[CJK UNIFIED IDEOGRAPH-4E03]]|  
-|[[U+4E04]] ([[19972]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00105.jpg" width=50 align=center>	|	[[丄]]	|CJK UNIFIED IDEOGRAPH-4E04|
-|[[U+4E05]] ([[19973]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00106.jpg" width=50 align=center>	|	[[丅]]	|CJK UNIFIED IDEOGRAPH-4E05|
-|[[U+4E06]] ([[19974]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00107.jpg" width=50 align=center>	|	[[丆]]	|CJK UNIFIED IDEOGRAPH-4E06|
+|[[U+4E00]] ([[19968]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00101.jpg" width=50 align=center>	|[[一]]	|CJK UNIFIED IDEOGRAPH-4E00|  
+|[[U+4E01]] ([[19969]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00102.jpg" width=50 align=center>	|[[丁]]	|CJK UNIFIED IDEOGRAPH-4E01|  
+|[[U+4E02]] ([[19970]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00103.jpg" width=50 align=center>	|[[丂]]	|CJK UNIFIED IDEOGRAPH-4E02|  
+|[[U+4E03]] ([[19971]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00104.jpg" width=50 align=center>	|[[七]]	|CJK UNIFIED IDEOGRAPH-4E03|  
+|[[U+4E04]] ([[19972]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00105.jpg" width=50 align=center>	|[[丄]]	|CJK UNIFIED IDEOGRAPH-4E04|
+|[[U+4E05]] ([[19973]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00106.jpg" width=50 align=center>	|[[丅]]	|CJK UNIFIED IDEOGRAPH-4E05|
+|[[U+4E06]] ([[19974]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00107.jpg" width=50 align=center>	|[[丆]]	|CJK UNIFIED IDEOGRAPH-4E06|
 |U+4E07 ([[19975]])	|<img src="https://github.com/sinisa632/biblija/blob/bin/00108.jpg" width=50 align=center>	|[[万]]	|CJK UNIFIED IDEOGRAPH-4E07|
 |U+4E08 ([[19976]]) |<img src="https://github.com/sinisa632/biblija/blob/bin/00109.jpg" width=50 align=center>		|[[丈]]	|CJK UNIFIED IDEOGRAPH-4E08|
 |U+4E09 ([[19977]])	|<img src="https://github.com/sinisa632/biblija/blob/bin/00110.jpg" width=50 align=center>	|[[三]]	|CJK UNIFIED IDEOGRAPH-4E09|
@@ -47,7 +47,7 @@
 |U+4E20 ([[20000]])	|<img src="https://github.com/sinisa632/biblija/blob/bin/00133.jpg" width=50 align=center>	|[[丠]]	|CJK UNIFIED IDEOGRAPH-4E20|
 |U+4E21 ([[20001]])	|<img src="https://github.com/sinisa632/biblija/blob/bin/00134.jpg" width=50 align=center>	|[[両]]	|CJK UNIFIED IDEOGRAPH-4E21|
 |U+4E22 ([[20002]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00135.jpg" width=50 align=center>		|[[丢]]	|CJK UNIFIED IDEOGRAPH-4E22|
-|U+4E23 ([[20003]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00136.jpg" width=50 align=center>	|[[丣]]	|CJK UNIFIED IDEOGRAPH-4E23|
+|U+4E23 ([[20003]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00136.jpg" width=50 align=center>		|[[丣]]	|CJK UNIFIED IDEOGRAPH-4E23|
 |U+4E24 ([[20004]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00137.jpg" width=50 align=center>		|[[两]]	|CJK UNIFIED IDEOGRAPH-4E24|
 |U+4E25 ([[20005]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00138.jpg" width=50 align=center>		|[[严]]	|CJK UNIFIED IDEOGRAPH-4E25|
 |U+4E26 ([[20006]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00139.jpg" width=50 align=center>		|[[並]]	|CJK UNIFIED IDEOGRAPH-4E26|
