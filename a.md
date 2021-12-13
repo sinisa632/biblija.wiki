@@ -1,5 +1,8 @@
 # a
 
+# [[🁁]]
+
+
 [[z]] [[b]]
 
 ---
@@ -38,9 +41,9 @@ abdiel	1	0	0	1
 abdon	8	0	0	8
 abednego	14	0	0	14
 [[abel]]	9	4	0	13
-abelbethmaachah	2	0	0	2
-abelmaim	1	0	0	1
-abelmeholah	3	0	0	3
+[[abelbethmaachah]]	2	0	0	2
+[[abelmaim]]	1	0	0	1
+[[abelmeholah]]	3	0	0	3
 abelmizraim	1	0	0	1
 abelshittim	1	0	0	1
 abez	1	0	0	1
