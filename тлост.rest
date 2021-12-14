@@ -1,0 +1,5 @@
+[[т]][[лост]] [[тлос]][[т]]
+
+
+.. |caution| image:: warning.png
+             :alt: Warning!
