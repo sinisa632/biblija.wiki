@@ -29,7 +29,7 @@ Rashi                                    Navamsa                (spouse)
 
 Bhava Kundali                            Chandra Kundali
 
-�����������������������������Ŀ          �����������������������������Ŀ
++�����������������������������Ŀ          �����������������������������Ŀ
 � \           / \           / �          � \  MaRRa    / \           / �
 �   \       /     \       /   �          �   \       /     \       /   �
 � Ch  \ 2 /         \ 12/     �          �     \ 4 /      Ch \ 2 /     �
@@ -38,17 +38,17 @@ Bhava Kundali                            Chandra Kundali
 �   /  Ra   \  1  /   Bu  \   �          �   /       \  3  /       \   �
 � /         4 \ / 10  Sa    \ �          � /         6 \ / 12        \ �
 � \           / \     Ke    / �          � \           / \           / �
-�   \       /  7  \       /   �          �   \       /  9  \       /   �
-�  Ma \   /         \   /     �          �     \   /         \   /     �
-�     5 \             / 9     �          �     7 \ Sk Bu       / 11    �
-�     / 6 \         / 8 \  Sk �          �     / 8 \         / Sy\  Gu �
-�   /       \     /       \   �          �   /       \     / Ke Sa \   �
-� /           \ /           \ �          � /           \ /           \ �
-�������������������������������          �������������������������������
+|�   \       /  7  \       /   �          �   \       /  9  \       /   �
+|�  Ma \   /         \   /     �          �     \   /         \   /     �
+|�     5 \             / 9     �          �     7 \ Sk Bu       / 11    �
+|�     / 6 \         / 8 \  Sk �          �     / 8 \         / Sy\  Gu �
+|�   /       \     /       \   �          �   /       \     / Ke Sa \   �
+|� /           \ /           \ �          � /           \ /           \ �
++�������������������������������          �������������������������������
 
-Graha    Degree    Rashi   Dignity Avasthas  Shad  Bal Nakshatra Pada/Lord
-Lagna    24:15:27  Mesha                                Bharani     (4/Sk)
-Surya    21:36:31  Makara  GrtEn Slp Yth low       1.17 Sravana     (4/Ch)
+|Graha    Degree    Rashi   Dignity Avasthas  Shad  Bal Nakshatra Pada/Lord
+|Lagna    24:15:27  Mesha                                Bharani     (4/Sk)
+|Surya    21:36:31  Makara  GrtEn Slp Yth low       1.17 Sravana     (4/Ch)
 Chandr   00:30:59  Mithuna Neutr Drm Inf poor      1.19 Mrigasira   (3/Ma)
 Mangal   21:44:54R Karka   Debil Slp Yth low       1.13 Aslesha     (2/Bu)
 Budha    28:05:48  Dhanu   Frnd  Drm Dd  serene    1.04 Uttarashadh (1/Sy)
