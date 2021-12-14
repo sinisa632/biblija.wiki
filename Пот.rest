@@ -1,0 +1,17 @@
+[[П]][[от]] [[По]][[т]]
+
+
+Auto-symbol footnotes are also
+possible, like this: [*]_ and [*]_.
+.. [*] This is the first one.
+.. [*] This is the second one.
+
+
+An "empty comment" does not
+consume following blocks.
+(An empty comment is ".." with
+blank lines before and after.)
+..
+
+        So this block is not "lost",
+        despite its indentation.
