@@ -1,0 +1,11 @@
+[[о]][[то]] [[от]][[о]]
+
+.. DANGER::
+   Beware killer rabbits!
+
+
++------------------------+
+|        !DANGER!        |
+|                        |
+| Beware killer rabbits! |
++------------------------+
