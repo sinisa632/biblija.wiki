@@ -1,10 +1,11 @@
 This table shows in how many verses each word is being used.
 
-word	O.T.	N.T.	Apocr.	Bible
-naam	1	0	0	1
-naamah	5	0	0	5
-naaman	13	1	0	14
-naaman's	1	0	0	1
+|word|	O.T.|	N.T.|	Apocr.|	Bible|
+|---|---|---|---|
+|[[naam]]|	1	|0	|0	|1|
+|[[naamah]]|	|5	|0	|0	|5|
+|[[naaman]]	|13	|1	|0	|14|
+|naaman's	1	0	0	1
 naamathite	4	0	0	4
 naamites	1	0	0	1
 naarah	2	0	0	2
@@ -19,7 +20,7 @@ nabal's	4	0	0	4
 nabarias	0	0	1	1
 nabathites	0	0	2	2
 naboth	18	0	0	18
-nabuchodonosor	0	0	34	34
+|[[nabuchodonosor]]	|0	|0	|34	|34|
 nachon's	1	0	0	1
 nachor	1	1	0	2
 nadab	20	0	0	20
@@ -77,7 +78,7 @@ nasor	0	0	1	1
 nathan	38	1	2	41
 nathanael	0	6	3	9
 nathanias	0	0	1	1
-nathanmelech	1	0	0	1
+|[[nathanmelech]]	|1	|0	|0	|1|
 nation	99	28	74	201
 nations	284	37	63	384
 native	1	0	0	1
@@ -113,8 +114,8 @@ nebajoth	3	0	0	3
 neballat	1	0	0	1
 nebat	25	0	1	26
 nebo	13	0	0	13
-nebuchadnezzar	57	0	0	57
-nebuchadrezzar	31	0	0	31
+|[[nebuchadnezzar]]	|57	|0	|0	|57|
+|[[nebuchadrezzar]]	|31	|0	|0	|31|
 nebushasban	1	0	0	1
 nebuzaradan	15	0	0	15
 necessary	1	8	8	17
@@ -177,7 +178,7 @@ nephusim	1	0	0	1
 ner	16	0	0	16
 nereus	0	1	0	1
 nergal	1	0	0	1
-nergalsharezer	2	0	0	2
+|[[nergalsharezer]]	|2	|0	|0	|2|
 neri	0	1	0	1
 neriah	10	0	0	10
 nerias	0	0	1	1
@@ -267,14 +268,14 @@ noonday	7	0	0	7
 noontide	1	0	0	1
 noph	7	0	0	7
 nophah	1	0	0	1
-nor	498	98	118	714
+|[nor]]|	498	|98	|118	|714|
 north	122	3	4	129
 northern	2	0	1	3
 northward	24	0	0	24
 nose	12	0	0	12
 noses	2	0	1	3
 nostrils	15	0	1	16
-not	3845	1735	999	6579
+|[[not]]	|3845	|1735	|999	|6579|
 notable	2	3	3	8
 notably	0	0	1	1
 note	1	2	1	4
@@ -283,7 +284,7 @@ notes	0	0	1	1
 nothing	109	112	61	282
 notice	1	1	0	2
 notified	0	0	1	1
-notwithstanding	23	13	5	41
+|[[notwithstanding]]	|23	|13	|5	|41|
 nought	24	11	12	47
 nourish	5	0	7	12
 nourished	4	6	8	18
