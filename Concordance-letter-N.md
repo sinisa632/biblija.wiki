@@ -1,7 +1,7 @@
 This table shows in how many verses each word is being used.
 
 |word|	O.T.|	N.T.|	Apocr.|	Bible|
-|---|---|---|---|
+|---|---|---|---|---|
 |[[naam]]|	1	|0	|0	|1|
 |[[naamah]]|	|5	|0	|0	|5|
 |[[naaman]]	|13	|1	|0	|14|
