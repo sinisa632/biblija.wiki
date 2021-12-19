@@ -1,13 +1,15 @@
 Alphabetic
-Symbol	Name	RTGS	IPA	Class
-Thai	RTGS	Meaning	Initial	Final	Initial	Final
-ก	ก ไก่	ko kai	chicken	k	k	[k]	[k̚]	mid
-ข	ข ไข่	kho khai	egg	kh	k	[kʰ]	[k̚]	high
-ฃ[a]	ฃ ขวด	kho khuat	bottle (obsolete)	kh	k	[kʰ]	[k̚]	high
-ค	ค ควาย	kho khwai	buffalo	kh	k	[kʰ]	[k̚]	low
-ฅ[b]	ฅ คน	kho khon	person (obsolete)	kh	k	[kʰ]	[k̚]	low
-ฆ	ฆ ระฆัง	kho ra-khang	bell	kh	k	[kʰ]	[k̚]	low
-ง	ง งู	ngo ngu	snake	ng	ng	[ŋ]	[ŋ]	low
+
+|Symbol	|Name	|-|-|RTGS|-	|IPA|-	|Class|
+|---|---|---|---|---|---|---|---|---|
+|Thai	|RTGS	|Meaning	|Initial	|Final	|Initial	|Final|-|-|-|
+|ก	|ก ไก่	|ko kai	|chicken	|k	|k	|[k]	|[k̚]	|mid|
+|ข	|ข ไข่	|kho khai	|egg	|kh	|k	|[kʰ]	|[k̚]	|high|
+|ฃ[a]	|ฃ ขวด	|kho khuat|	bottle (obsolete)	|kh	|k	|[kʰ]	|[k̚]	|high|
+|ค	|ค ควาย	|kho khwai	|buffalo	|kh	|k	|[kʰ]	|[k̚]	|low|
+|ฅ[b]	|ฅ คน	|kho khon	|person (obsolete)	|kh	|k	|[kʰ]	|[k̚]	|low|
+|ฆ	|ฆ ระฆัง	|kho ra-khang	|bell	|kh	|k	|[kʰ]	|[k̚]	|low|
+|ง	|ง งู	|ngo ngu	|snake	|ng	|ng	|[ŋ]	|[ŋ]	|low|
 จ	จ จาน	cho chan	plate	ch	t	[tɕ]	[t̚]	mid
 ฉ	ฉ ฉิ่ง	cho ching	cymbals	ch	 –	[tɕʰ]	–	high
 ช	ช ช้าง	cho chang	elephant	ch	t	[tɕʰ]	[t̚]	low
