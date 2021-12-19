@@ -2,7 +2,7 @@ Alphabetic
 
 |Symbol	|Name	|-|-|RTGS|-	|IPA|-	|Class|
 |---|---|---|---|---|---|---|---|---|
-|Thai	|RTGS	|Meaning	|Initial	|Final	|Initial	|Final|-|-|-|
+|Thai	|RTGS	|-|Meaning	|Initial	|Final	|Initial	|Final|-|-|
 |ก	|ก ไก่	|ko kai	|chicken	|k	|k	|[k]	|[k̚]	|mid|
 |ข	|ข ไข่	|kho khai	|egg	|kh	|k	|[kʰ]	|[k̚]	|high|
 |ฃ[a]	|ฃ ขวด	|kho khuat|	bottle (obsolete)	|kh	|k	|[kʰ]	|[k̚]	|high|
