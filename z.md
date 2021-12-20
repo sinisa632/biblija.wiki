@@ -1,14 +1,14 @@
 [[Concordance letter Z]]
 This table shows in how many verses each word is being used.
 
-|word	O.T.	N.T.	Apocr.	Bible|
-|---|
-|[[zaanaim]]	1	0	0	1|
-zaanan	1	0	0	1
-zaanannim	1	0	0	1
-zaavan	1	0	0	1
-zabad	8	0	0	8
-zabadaias	0	0	1	1
+|word|	O.T.|	N.T.|	Apocr.|	Bible|
+|---|---|---|---|---|
+|[[zaanaim]]	|1	|0	|0	|1|
+|[[zaanan]]	|1	|0	|0	|1|
+|[[zaanannim]]	|1	|0	|0	|1|
+|[[zaavan]]	|1	|0	|0	|1|
+|[[zabad]]	|8	|0	|0	|8|
+|[[zabadaias]]	|0	|0	|1	|1|
 zabadeans	0	0	1	1
 zabbai	2	0	0	2
 zabbud	1	0	0	1
