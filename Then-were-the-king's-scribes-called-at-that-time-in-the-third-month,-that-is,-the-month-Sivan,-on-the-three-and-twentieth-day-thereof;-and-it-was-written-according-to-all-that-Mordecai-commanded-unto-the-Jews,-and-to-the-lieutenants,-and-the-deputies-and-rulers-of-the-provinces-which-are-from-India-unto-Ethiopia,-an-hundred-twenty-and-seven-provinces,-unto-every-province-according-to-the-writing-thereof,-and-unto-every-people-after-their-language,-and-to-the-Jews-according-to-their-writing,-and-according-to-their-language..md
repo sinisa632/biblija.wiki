@@ -21,3 +21,6 @@ Jeremiah 44:12: And I will take the remnant of Judah, [..] [403]
 [[Jes. Glava 08]]
 
 8:9  [[I]] [[dozvaše]] [[pisare]] [[careve]] [[u]] [[isto]] [[vreme]], [[trećeg]] [[meseca]], [[koji]] [[je]] [[mesec]] [[Sivan]], [[dvadeset]] [[trećeg]] [[dana]], [[i]] [[pisa]] [[se]] [[sve]], kako zapovedi Mardohej, Judejcima i namesnicima i knezovima i upraviteljima po zemljama, od Indije do Etiopije, sto i dvadeset i sedam zemalja, u svaku zemlju njenim pismom i svakom narodu njegovim jezikom, i Judejcima njihovim pismom i njihovim jezikom.
+
+
+[[9 แล้วพระองค์ทรงเรียกราชอาลักษณ์เข้ามาในเวลานั้นในเดือนที่สามซึ่งเป็นเดือนสิวัน ณ วันที่ยี่สิบสาม และให้เขียนกฤษฎีกาตามที่โมรเดคัยบัญชาทุกอย่างเกี่ยวกับพวกยิว ถึงบรรดาสมุหเทศาภิบาล และผู้ว่าราชการ และเจ้าหน้าที่ของมณฑล ตั้งแต่อินเดียถึงเอธิโอเปีย ร้อยยีสิบเจ็ดมณฑล ไปถึงทุกมณฑลเป็นอักขระของมณฑลนั้น และถึงชนทุกชาติเป็นภาษาของเขา และถึงพวกยิวเป็นอักขระและในภาษาของเขา]]
