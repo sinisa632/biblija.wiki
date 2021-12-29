@@ -1,0 +1,1 @@
+[[Tasol]] [[mi givim ol grinpela lip na gras samting olsem kaikai bilong olgeta bikpela na liklik animal na bilong olgeta pisin.” Orait ol dispela samting i kamap olsem God i tok.]]
