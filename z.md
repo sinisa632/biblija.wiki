@@ -9,14 +9,14 @@ This table shows in how many verses each word is being used.
 |[[zaavan]]	|1	|0	|0	|1|
 |[[zabad]]	|8	|0	|0	|8|
 |[[zabadaias]]	|0	|0	|1	|1|
-zabadeans	0	0	1	1
-zabbai	2	0	0	2
-zabbud	1	0	0	1
-zabdeus	0	0	1	1
-zabdi	6	0	0	6
-zabdiel	2	0	1	3
-zabud	1	0	0	1
-zabulon	0	3	0	3
+|[[zabadeans]]	|0	|0	|1	|1|
+|[[zabbai]]	|2	|0	|0	|2|
+|[[zabbud]]	|1	|0	|0	|1|
+|[[zabdeus]]	|0	|0	|1	|1|
+|[[zabdi]]	|6	|0	|0	|6|
+|[[zabdiel]]	|2	|0	|1	|3|
+|[[zabud]]	|1	|0	|0	|1|
+|[[zabulon]]	|0	|3	|0	|3|
 zaccai	2	0	0	2
 zacchaeus	0	3	0	3
 zaccheus	0	0	1	1
@@ -172,6 +172,6 @@ zuar	5	0	0	5
 zuph	3	0	0	3
 zur	5	0	0	5
 zuriel	1	0	0	1
-zurishaddai	5	0	0	5
-|[[zuzims]]	1	0	0	1|
+|[[zurishaddai]]	|5	|0	|0	|5|
+|[[zuzims]]	|1	|0	|0	|1|
 
