@@ -1,0 +1,1 @@
+[[z]][[urishaddai]] [[zurishadda]][[i]]
