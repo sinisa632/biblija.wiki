@@ -1,0 +1,1 @@
+[[r]][[ishaddai]] [[rishadda]][[i]]
