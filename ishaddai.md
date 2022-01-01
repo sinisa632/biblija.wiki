@@ -1,0 +1,1 @@
+[[i]][[shaddai]] [[ishadda]][[i]]
