@@ -1,0 +1,1 @@
+[[P]][[UTANAC]] [[PUTANA]][[C]]
