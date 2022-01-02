@@ -1,0 +1,1 @@
+[[I]][[PUTANA]] [[IPUTAN]][[A]]
