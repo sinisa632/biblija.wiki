@@ -1,1 +1,1 @@
-[a](https://github.com/sinisa632/biblija/wiki/a)
+# [[a]][[bacuc]] [[abacu]][[c]]
