@@ -1,13 +1,14 @@
 # Concordance letter E
 This table shows in how many verses each word is being used.
+[[Concordance letter D]] [[Concordance letter F]]
 
 |word|	O.T.|	N.T.|	Apocr.|	Bible|
 |---|---|---|---|---|
 |[[each]]|	42|	5|	2|	49|
 |[[eagle]]|	21|	2|	10|	33|
-eagle's	2	0	1	3
-eagles	5	2	0	7
-eagles'	2	0	0	2
+|[[eagle's]]|	2|	0|	1|	3|
+|[[eagles]]|	5|	2|	0|	7|
+|[[eagles']]|	2|	0|	0|	2|
 eanes	0	0	1	1
 ear	99	19	16	134
 eared	1	0	0	1
