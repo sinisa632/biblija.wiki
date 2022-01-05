@@ -1,0 +1,1 @@
+[[a]][[gabonds]] [[agabond]][[s]]
