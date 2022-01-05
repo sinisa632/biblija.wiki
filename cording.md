@@ -1,0 +1,1 @@
+[[c]][[ording]] [[cordin]][[g]]
