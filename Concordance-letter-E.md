@@ -1,6 +1,6 @@
 # Concordance letter E
 This table shows in how many verses each word is being used.
-[[Concordance letter D]] [[Concordance letter F]]
+[[Concordance letter D|D]] [[Concordance letter F|F]]
 
 |word|	O.T.|	N.T.|	Apocr.|	Bible|
 |---|---|---|---|---|
