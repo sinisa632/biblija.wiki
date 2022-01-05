@@ -1,0 +1,3 @@
+[[v]][[agabonds]] [[vagabond]][[s]]
+
+[[]]
