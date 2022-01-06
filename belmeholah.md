@@ -1,1 +1,1 @@
-[[b]][elmeholah]] [[belmehola]][[h]]
+[[b]][[elmeholah]] [[belmehola]][[h]]
