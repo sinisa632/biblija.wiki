@@ -32,8 +32,8 @@ variableness	0	1	0	1
 variance	0	2	1	3
 variety	0	0	4	4
 vashni	1	0	0	1
-vashti	10	0	0	10
-vats	1	0	0	1
+|[[vashti]]	|10	|0	|0	|10|
+|[[vats]]	|1	|0	|0	|1|
 vault	0	0	1	1
 vaunt	1	0	1	2
 vaunteth	0	1	0	1
