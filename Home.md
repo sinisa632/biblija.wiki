@@ -1,6 +1,6 @@
 Welcome to the biblija wiki!
 
-[[000101001]]
+[000101001](https://github.com/sinisa632/brojevi/wiki/000101001)
 
 <div align=center>
 
