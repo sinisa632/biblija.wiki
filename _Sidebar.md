@@ -1,4 +1,4 @@
-[[000101001]]
+[000101001](https://github.com/sinisa632/brojevi/wiki/000101001)
 
 [pouke](https://pouke.org/svetopismo/biblija.php)
 
