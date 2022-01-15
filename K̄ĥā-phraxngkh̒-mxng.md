@@ -1,1 +1,0 @@
-[[K̄ĥā phraxngkh̒]] [[mxng]]
