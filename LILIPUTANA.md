@@ -1,1 +1,0 @@
-[[L]][[ILIPUTANA]] [[LILIPUTAN]][[A]]
