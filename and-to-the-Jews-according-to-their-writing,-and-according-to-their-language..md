@@ -1,1 +1,0 @@
-[[and]] [[to the Jews according to their writing, and according to their language.]]
