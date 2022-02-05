@@ -1,1 +1,0 @@
-[[I]][[PUTANAC]] [[IPUTANA]][[C]]
