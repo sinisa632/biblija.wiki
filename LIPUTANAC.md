@@ -1,1 +1,0 @@
-[[L]][[IPUTANAC]] [[LIPUTANA]][[C]]
